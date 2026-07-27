@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Research — DentalSysAI</title>
+<meta name="description" content="DentalSysAI research: age prediction and gender classification from dental X-ray images using deep learning." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f8a8a'/><text x='50' y='68' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='48' fill='white' text-anchor='middle'>DS</text></svg>" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">DS</span>
+      DentalSysAI
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Research</span>
+      <h1>Understanding age and sex through dental radiographs</h1>
+      <p>Our research applies deep learning to panoramic and periapical dental X-rays to extract biologically meaningful information — supporting forensic identification, growth assessment, and clinical decision-making.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="research-block">
+        <div>
+          <span class="status-pill status-active">Ongoing research</span>
+          <h2>Age Prediction from Dental X-ray</h2>
+          <p>This study estimates a person's chronological age from panoramic dental radiographs by learning patterns of tooth development, root formation, and alveolar bone density. Accurate age estimation from dental features is widely used in forensic odontology, pediatric dentistry, and legal age verification when official records are unavailable.</p>
+          <p>We frame the problem as a regression task, training convolutional neural networks on annotated X-ray datasets with cross-validation to reduce overfitting and improve generalization across age groups and imaging equipment.</p>
+          <div class="tag-row">
+            <span class="tag">CNN Regression</span>
+            <span class="tag tag-blue">Panoramic Radiograph</span>
+            <span class="tag tag-muted">Forensic Odontology</span>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size:1rem; margin-bottom:4px;">Research pipeline</h3>
+          <ol class="pipeline">
+            <li><span class="step-num">1</span> Data collection &amp; anonymization of panoramic X-rays with verified age labels</li>
+            <li><span class="step-num">2</span> Preprocessing: cropping, contrast normalization, tooth/jaw ROI segmentation</li>
+            <li><span class="step-num">3</span> Model training with CNN backbones (e.g. ResNet, EfficientNet) for age regression</li>
+            <li><span class="step-num">4</span> Evaluation using MAE / RMSE across age brackets and dataset sources</li>
+            <li><span class="step-num">5</span> Deployment as a prototype prediction tool for internal testing</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="research-block">
+        <div>
+          <span class="status-pill status-active">Ongoing research</span>
+          <h2>Gender Classification from Dental X-ray</h2>
+          <p>This study classifies biological sex from dental and craniofacial structures visible in X-ray images, such as jaw morphology, tooth size dimorphism, and bone density patterns. Reliable sex classification supports forensic identification workflows and complements age estimation in building a fuller biological profile from radiographic evidence.</p>
+          <p>We evaluate several CNN architectures for binary classification, comparing performance across datasets to understand robustness to variation in imaging devices, populations, and image quality.</p>
+          <div class="tag-row">
+            <span class="tag">CNN Classification</span>
+            <span class="tag tag-blue">Craniofacial Morphology</span>
+            <span class="tag tag-muted">Forensic Identification</span>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size:1rem; margin-bottom:4px;">Research pipeline</h3>
+          <ol class="pipeline">
+            <li><span class="step-num">1</span> Dataset curation with verified sex labels from clinical records</li>
+            <li><span class="step-num">2</span> Preprocessing &amp; augmentation to balance class distribution</li>
+            <li><span class="step-num">3</span> Training &amp; comparing CNN backbones for binary classification</li>
+            <li><span class="step-num">4</span> Evaluation using accuracy, precision/recall, and ROC-AUC</li>
+            <li><span class="step-num">5</span> Error analysis across age groups and image sources</li>
+          </ol>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Research areas</span>
+        <h2>Where these two lines are headed</h2>
+        <p>Longer-term, we aim to combine both models into a single biological-profile estimator, and to expand into related dental AI problems.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg></div>
+          <h3>Multi-task learning</h3>
+          <p>Combining age and sex prediction into one shared model to improve efficiency and leverage correlated features.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+          <h3>Explainability</h3>
+          <p>Using Grad-CAM and saliency methods to visualize which dental regions drive each prediction, for clinical trust.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div>
+          <h3>Broader dataset validation</h3>
+          <p>Testing model robustness across multiple institutions, imaging devices, and demographic populations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark">DS</span>DentalSysAI</a>
+        <p style="color:var(--text-muted); font-size:0.9rem; max-width:36ch; margin-top:12px;">A student–lecturer research workgroup applying artificial intelligence to dental radiograph analysis.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="team.html">Team</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:dentalsysai@example.ac.id">dentalsysai@example.ac.id</a></li>
+          <li><a href="https://github.com/dentalsysai" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="contact.html">Contact form</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DentalSysAI Research Workgroup.</span>
+      <span>Built for research transparency and open collaboration.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
